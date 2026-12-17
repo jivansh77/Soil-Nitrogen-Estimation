@@ -1,0 +1,48 @@
+# Secrets and local env
+.env
+.env.*
+*.pem
+
+# Private / raw research data (never commit)
+data/private/
+data/raw/
+data/full/
+*.xlsx
+*.xls
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.tif
+*.tiff
+*.joblib
+*.pkl
+
+# Block CSVs except the public dummy sample
+*.csv
+!data/sample/*.csv
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+catboost_info/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Local run outputs
+outputs/
+*.png
+!docs/**
+
+# Do not ship the IEEE-formatted PDF or presentation from this repo
+*.pptx
+m17220*.pdf

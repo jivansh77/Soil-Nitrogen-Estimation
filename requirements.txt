@@ -1,0 +1,9 @@
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+scipy>=1.11
+
+# Optional ensembles used in the paper's eight-model comparison
+# xgboost>=2.0
+# lightgbm>=4.0
+# catboost>=1.2

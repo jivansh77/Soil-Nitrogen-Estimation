@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+title: "Zone-stratified soil nitrogen estimation (code companion)"
+message: "Please cite the IEEE InGARSS 2026 paper, not only this repository."
+type: software
+authors:
+  - family-names: Chawla
+    given-names: Jivansh
+    email: jivansh777@gmail.com
+  - family-names: Chandiramani
+    given-names: Yeshvi
+  - family-names: Choudhary
+    given-names: Karan
+  - family-names: Chetwani
+    given-names: Kavya
+  - family-names: Bharambe
+    given-names: Ujwala
+  - family-names: Dhavale
+    given-names: Chhaya
+preferred-citation:
+  type: conference-paper
+  title: "Zone-Stratified Estimation of Soil Nitrogen Using Geospatial Regression: A Case Study of Kolhapur District"
+  authors:
+    - family-names: Chawla
+      given-names: Jivansh
+    - family-names: Chandiramani
+      given-names: Yeshvi
+    - family-names: Choudhary
+      given-names: Karan
+    - family-names: Chetwani
+      given-names: Kavya
+    - family-names: Bharambe
+      given-names: Ujwala
+    - family-names: Dhavale
+      given-names: Chhaya
+  year: 2026
+  collection-title: "IEEE India Geoscience and Remote Sensing Symposium (InGARSS)"
+  publisher:
+    name: IEEE
+  identifiers:
+    - type: other
+      value: "IEEE Paper ID 1571317220"
+      description: Conference paper ID (DOI to be added when IEEE Xplore assigns it)
